@@ -7,9 +7,9 @@
 
 Biblioteca de plugins usados
 
-*[npm mysql](https://www.npmjs.com/package/mysql) biblioteca para la conexión con mysql
-*[npm cheerio](https://www.npmjs.com/package/cheerio) emulación JQuery en el lado del servidor
-*[npm fs-extra](https://www.npmjs.com/package/fs-extra) ampliación de las características del acceso a ficheros
-*[npm mkdirp](https://www.npmjs.com/package/mkdirp) manipulación de carpetas
-*[npm xmldom](https://www.npmjs.com/package/xmldom) manipulación de html 
-*[npm socket-io](https://www.npmjs.com/package/socket.io) manejo de comunicación por sockets
+* [npm mysql](https://www.npmjs.com/package/mysql) biblioteca para la conexión con mysql
+* [npm cheerio](https://www.npmjs.com/package/cheerio) emulación JQuery en el lado del servidor
+* [npm fs-extra](https://www.npmjs.com/package/fs-extra) ampliación de las características del acceso a ficheros
+* [npm mkdirp](https://www.npmjs.com/package/mkdirp) manipulación de carpetas
+* [npm xmldom](https://www.npmjs.com/package/xmldom) manipulación de html 
+* [npm socket-io](https://www.npmjs.com/package/socket.io) manejo de comunicación por sockets
