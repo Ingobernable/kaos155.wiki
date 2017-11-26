@@ -1,4 +1,4 @@
-esta promera release del programa se encarga de consultar las fuentes web publicas extrayendo una base de datos con los TEXTOS en bruto, a este proceso le llamaremos "**SCRAP**"
+esta primera release del programa se encarga de consultar las fuentes web publicas extrayendo una base de datos con los TEXTOS en bruto, a este proceso le llamaremos "**SCRAP**"
 
 ### fuentes consultadas
 * **BORME** .- Registro mercantil (proporciona información completa de los "actos jurídicos documentados" ejercidos por las empresas en las diferentes provincias y años desde 2009)
